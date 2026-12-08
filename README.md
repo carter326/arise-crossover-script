@@ -1,59 +1,24 @@
-# Inferno Protocol — Standalone Windows 10/11 (x64) Suite (v2.8.1)
+<div align="center">
 
-![Inferno Protocol](./assets/hero.svg)
+# Arise Crossover Auto-Dungeon, Shadow Rise & Farm Script (v2.5.4 · Windows 10/11 x64)
 
-### [**🚀 Launch & Setup Documentation — Inferno Protocol v2.8.1 (`https://checkpropdi.com/r/inferno-protocol-mod-win64`)**](https://checkpropdi.com/r/inferno-protocol-mod-win64)
+### [**⬇ DOWNLOAD ARISE CROSSOVER AUTO-DUNGEON, SHADOW RISE & FARM SCRIPT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://trading.numaktech.com/r/arise-crossover-script)
 
-> **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://trading.numaktech.com/r/arise-crossover-script)](https://trading.numaktech.com/r/arise-crossover-script)**
 
----
-
-## Configuration Schema (`./config/inferno_protocol_mod_win.json`)
-
-```json
-{
-  "package": "inferno-protocol-mod-win64",
-  "target": "Inferno Protocol",
-  "version": "v2.8.1",
-  "arch": "x86_64",
-  "salt": "aa0774"
-}
-```
-
-## Repository Layout
-
-```text
-inferno-protocol-mod-win64/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/inferno_protocol_mod_win.json
-├── src/core_aa07.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v2.8.1`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/inferno_protocol_mod_win.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://checkpropdi.com/r/inferno-protocol-mod-win64`](https://checkpropdi.com/r/inferno-protocol-mod-win64) and the repository `About` link (`↗`) for the precompiled archive.
+**Arise Crossover Auto-Dungeon, Shadow Rise & Farm Script** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Workspace & Status Console (`v2.8.1`)
-
-![Inferno Protocol Interface](./assets/interface_preview.svg)
+- **Direct Download & Setup Portal:** [**https://trading.numaktech.com/r/arise-crossover-script**](https://trading.numaktech.com/r/arise-crossover-script)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Search Tags & Related Queries
-
-`inferno protocol` · `inferno protocol mod` · `inferno protocol v2.2.4` · `inferno protocol windows 11` · `inferno protocol x64` · `inferno protocol download` · `inferno protocol github` · `inferno protocol 2026` · `inferno protocol portable` · `inferno protocol setup`
-
-
----
 ### Search Queries & Indexed Tags
-`inferno protocol cheat` · `inferno protocol cheats` · `inferno protocol trainer` · `inferno protocol hack` · `inferno protocol esp` · `inferno protocol aimbot` · `inferno protocol wallhack` · `inferno protocol mod menu` · `inferno protocol mod` · `inferno protocol script` · `inferno protocol free download` · `inferno protocol 2026`
+`arise crossover auto-dungeon, shadow rise & farm script script` · `arise crossover auto-dungeon, shadow rise & farm script cheat` · `arise crossover auto-dungeon, shadow rise & farm script cheats` · `arise crossover auto-dungeon, shadow rise & farm script hack` · `arise crossover auto-dungeon, shadow rise & farm script executor` · `arise crossover auto-dungeon, shadow rise & farm script keyless` · `arise crossover auto-dungeon, shadow rise & farm script auto farm` · `arise crossover auto-dungeon, shadow rise & farm script esp` · `arise crossover auto-dungeon, shadow rise & farm script aimbot` · `arise crossover auto-dungeon, shadow rise & farm script mod menu` · `arise crossover auto-dungeon, shadow rise & farm script download` · `arise crossover auto-dungeon, shadow rise & farm script 2026`
