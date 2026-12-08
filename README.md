@@ -2,7 +2,7 @@
 
 ![Inferno Protocol](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — Inferno Protocol v2.8.1 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — Inferno Protocol v2.8.1 (`https://checkpropdi.com/r/inferno-protocol-mod-win64`)**](https://checkpropdi.com/r/inferno-protocol-mod-win64)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -39,7 +39,7 @@ inferno-protocol-mod-win64/
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/inferno_protocol_mod_win.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://checkpropdi.com/r/inferno-protocol-mod-win64`](https://checkpropdi.com/r/inferno-protocol-mod-win64) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -52,3 +52,8 @@ inferno-protocol-mod-win64/
 ## Search Tags & Related Queries
 
 `inferno protocol` · `inferno protocol mod` · `inferno protocol v2.2.4` · `inferno protocol windows 11` · `inferno protocol x64` · `inferno protocol download` · `inferno protocol github` · `inferno protocol 2026` · `inferno protocol portable` · `inferno protocol setup`
+
+
+---
+### Search Queries & Indexed Tags
+`inferno protocol cheat` · `inferno protocol cheats` · `inferno protocol trainer` · `inferno protocol hack` · `inferno protocol esp` · `inferno protocol aimbot` · `inferno protocol wallhack` · `inferno protocol mod menu` · `inferno protocol mod` · `inferno protocol script` · `inferno protocol free download` · `inferno protocol 2026`
